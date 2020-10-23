@@ -1,1 +1,16 @@
-Manufacturer ilk önce gerekli bilgilerle birlikte sisteme kayıt olur.Manufacturer hammadeyi tedarik eder sonra hammadeden bir ürün ortaya çıkarır.Ortaya çıkarılan bu ürün eticaret sitesine eklenir. Manufacturer ürünün fiyatını ve özelliklerini belirler. Satışa sunmuş oldu.Daha sonra satın alan müşterinin evine gitmek üzere kargoya verir.Müşterinin talebi doğrultusunda ürünü geri aldığında müşterinin parasını iade eder.Customer ilk önce gerekli bilgileri girerek sisteme kaydolur.Almak istediği ürünleri sepetine ekler.Ödeme şeklini seçer.Ödemeyi tamamlar.Eğer ürünü iade etmek isterse ürünü kargoyla geri yollar.
+1-Kaydolma
+2-Giriş yapma
+-------------
+Müşteri için
+3-Sepete ekleme
+4-Satın alma
+5-Ödemeyi yapma
+isteğe bağlı
+6-ürünü iade etme
+-------------
+Üretici için
+3-Ürün ekleme
+4-Ürünü satma
+5-Kargolama
+eğer müşteri ürünü iade ederse
+6-Para iadesi yapma
