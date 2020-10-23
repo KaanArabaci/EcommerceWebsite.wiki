@@ -12,5 +12,5 @@ isteğe bağlı
 3-Ürün ekleme
 4-Ürünü satma
 5-Kargolama
-eğer müşteri ürünü iade ederse
-6-Para iadesi yapma
+6-Para iadesi yapma (eğer müşteri ürünü iade ederse)
+
