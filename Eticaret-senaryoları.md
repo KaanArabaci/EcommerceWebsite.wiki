@@ -5,8 +5,8 @@ Müşteri için
 3-Sepete ekleme
 4-Satın alma
 5-Ödemeyi yapma
-isteğe bağlı
-6-ürünü iade etme
+6-ürünü iade etme(isteğe bağlı)
+
 
 Üretici için
 3-Ürün ekleme
